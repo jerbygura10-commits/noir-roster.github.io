@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOIR BEST PLAYERS</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+  color: white;
+  text-align: center;
+}
+
+/* Fade effect */
+.fade { opacity: 0; transition: opacity 0.5s ease-in-out; }
+.fade.show { opacity: 1; }
+
+/* LANDING */
+.landing {
+  cursor: pointer;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.landing h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: red;
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red;
+  margin: 0;
+}
+.landing p {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: red;
+  font-weight: bold;
+  text-shadow: 0 0 5px black;
+}
+
+/* REGIONS */
+.regions {
+  display: none;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+.regions h2 {
+  color: red;
+  margin-bottom: 20px;
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 0 0 10px red;
+}
+.region-buttons button {
+  margin: 10px;
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  background-color: #220000;
+  color: #fff;
+  border: 2px solid red;
+  border-radius: 6px;
+  text-shadow: 0 0 5px black;
+  transition: 0.2s;
+}
+.region-buttons button:hover { background-color: #440000; }
+
+/* LEADERBOARD */
+.leaderboard {
+  display: none;
+  margin: 20px auto;
+  max-width: 700px;
+  background: rgba(255,0,0,0.05);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,0,0,0.6);
+}
+.leaderboard h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: red;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px red, 0 0 20px red, 0 0 40px red;
+  font-family: 'Orbitron', sans-serif;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+  font-size: 1.1em;
+  table-layout: fixed;
+}
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255,0,0,0.4);
+  text-align: center;
+}
+th { color: red; font-weight: bold; text-shadow: 0 0 5px red; }
+tr:hover { background: rgba(255,0,0,0.2); transform: scale(1.01); transition: 0.2s; }
+
+.region { display: inline-block; padding: 4px 10px; border-radius: 12px; font-size: 0.9em; font-weight: bold; color: white; text-shadow: 0 0 5px black; }
+.AS, .EU, .NA, .AU { background: red; box-shadow: 0 0 10px red; }
+
+.rank-badge { display: inline-block; min-width: 40px; padding: 6px 12px; border-radius: 4px; font-weight: bold; text-align: center; transform: skew(-20deg); }
+.rank-badge span { display: inline-block; transform: skew(20deg); }
+.rank-1 { background: gold; color: black; box-shadow: 0 0 8px gold; }
+.rank-2 { background: silver; color: black; box-shadow: 0 0 8px silver; }
+.rank-3 { background: #cd7f32; color: black; box-shadow: 0 0 8px #cd7f32; }
+.rank-4, .rank-5, .rank-6 { background: gray; color: black; box-shadow: 0 0 6px gray; }
+
+.back-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #220000;
+  color: #fff;
+  border: 2px solid red;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+.back-button:hover { background-color: #440000; }
+</style>
+</head>
+<body>
+
+<!-- LANDING -->
+<div class="landing fade show" id="landing" onclick="showRegions()">
+  <h1>NOIR BEST PLAYERS</h1>
+  <p>discord.gg/trnchkds</p>
+</div>
+
+<!-- REGIONS -->
+<div class="regions fade" id="regions">
+  <h2>Select a Region</h2>
+  <div class="region-buttons">
+    <button onclick="showLeaderboard('AS')">Asia</button>
+    <button onclick="showLeaderboard('EU')">Europe</button>
+    <button onclick="showLeaderboard('NA')">North America</button>
+    <button onclick="showLeaderboard('AU')">Australia</button>
+  </div>
+</div>
+
+<!-- AS LEADERBOARD -->
+<div class="leaderboard fade" id="AS">
+  <h2>STAR PLAYERS OF NOIR ASIA</h2>
+  <table>
+    <thead><tr><th>RANK</th><th>NAME</th><th>REGION</th></tr></thead>
+    <tbody>
+      <tr><td><span class="rank-badge rank-1"><span>1</span></span></td><td>Arsakha</td><td><span class="region AS">AS</span></td></tr>
+      <tr><td><span class="rank-badge rank-2"><span>2</span></span></td><td>Acropolisgarden</td><td><span class="region AS">AS</span></td></tr>
+      <tr><td><span class="rank-badge rank-3"><span>3</span></span></td><td>360Mall</td><td><span class="region AS">AS</span></td></tr>
+      <tr><td><span class="rank-badge rank-4"><span>4</span></span></td><td>ItsWildy</td><td><span class="region AS">AS</span></td></tr>
+      <tr><td><span class="rank-badge rank-5"><span>5</span></span></td><td>Zrtv</td><td><span class="region AS">AS</span></td></tr>
+      <tr><td><span class="rank-badge rank-6"><span>6</span></span></td><td>Holyaxe</td><td><span class="region AS">AS</span></td></tr>
+    </tbody>
+  </table>
+  <button class="back-button" onclick="backToRegions()">Back</button>
+</div>
+
+<!-- EU LEADERBOARD -->
+<div class="leaderboard fade" id="EU">
+  <h2>STAR PLAYERS OF NOIR EUROPE</h2>
+  <table>
+    <thead><tr><th>RANK</th><th>NAME</th><th>REGION</th></tr></thead>
+    <tbody>
+      <tr><td><span class="rank-badge rank-1"><span>1</span></span></td><td>Boomboy</td><td><span class="region EU">EU</span></td></tr>
+      <tr><td><span class="rank-badge rank-2"><span>2</span></span></td><td>Legertje08</td><td><span class="region EU">EU</span></td></tr>
+      <tr><td><span class="rank-badge rank-3"><span>3</span></span></td><td>Terrifier_</td><td><span class="region EU">EU</span></td></tr>
+    </tbody>
+  </table>
+  <button class="back-button" onclick="backToRegions()">Back</button>
+</div>
+
+<!-- NA LEADERBOARD -->
+<div class="leaderboard fade" id="NA">
+  <h2>STAR PLAYERS OF NOIR NORTH AMERICA</h2>
+  <table>
+    <thead><tr><th>RANK</th><th>NAME</th><th>REGION</th></tr></thead>
+    <tbody>
+      <tr><td><span class="rank-badge rank-1"><span>1</span></span></td><td>BidenPvP</td><td><span class="region NA">NA</span></td></tr>
+      <tr><td><span class="rank-badge rank-2"><span>2</span></span></td><td>Cloudmlol</td><td><span class="region NA">NA</span></td></tr>
+      <tr><td><span class="rank-badge rank-3"><span>3</span></span></td><td>FastAnchorer</td><td><span class="region NA">NA</span></td></tr>
+      <tr><td><span class="rank-badge rank-4"><span>4</span></span></td><td>Rayman786</td><td><span class="region NA">NA</span></td></tr>
+    </tbody>
+  </table>
+  <button class="back-button" onclick="backToRegions()">Back</button>
+</div>
+
+<!-- AU LEADERBOARD -->
+<div class="leaderboard fade" id="AU">
+  <h2>STAR PLAYERS OF NOIR AUSTRALIA</h2>
+  <table>
+    <thead><tr><th>RANK</th><th>NAME</th><th>REGION</th></tr></thead>
+    <tbody>
+      <tr><td><span class="rank-badge rank-1"><span>1</span></span></td><td>hopesly</td><td><span class="region AU">AU</span></td></tr>
+      <tr><td><span class="rank-badge rank-2"><span>2</span></span></td><td>awesomesauce</td><td><span class="region AU">AU</span></td></tr>
+    </tbody>
+  </table>
+  <button class="back-button" onclick="backToRegions()">Back</button>
+</div>
+
+<script>
+function fadeOutIn(hideEl, showEl) {
+  hideEl.classList.remove('show');
+  setTimeout(() => {
+    hideEl.style.display = 'none';
+    showEl.style.display = 'block';
+    setTimeout(() => showEl.classList.add('show'), 50);
+  }, 300);
+}
+
+function showRegions() {
+  fadeOutIn(document.getElementById('landing'), document.getElementById('regions'));
+}
+
+function showLeaderboard(region) {
+  const regionsEl = document.getElementById('regions');
+  const leaderboardEls = ['AS','EU','NA','AU'].map(id => document.getElementById(id));
+  leaderboardEls.forEach(lb => { lb.style.display='none'; lb.classList.remove('show'); });
+  fadeOutIn(regionsEl, document.getElementById(region));
+}
+
+function backToRegions() {
+  const leaderboardEls = ['AS','EU','NA','AU'].map(id => document.getElementById(id));
+  leaderboardEls.forEach(lb => { lb.classList.remove('show'); });
+  setTimeout(() => {
+    leaderboardEls.forEach(lb => lb.style.display = 'none');
+    document.getElementById('regions').style.display = 'block';
+    setTimeout(() => document.getElementById('regions').classList.add('show'), 50);
+  }, 300);
+}
+</script>
+</body>
+</html>
